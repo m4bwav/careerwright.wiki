@@ -1,6 +1,6 @@
 <!-- wikiwright commands: written from the tool's own help. Run the command again instead of editing. -->
 
-Every command of `cr.py` 0.2.0, printed from the tool's own help.
+Every command of `cr.py` 0.3.0, printed from the tool's own help.
 
 | command | what it does |
 |---|---|
@@ -144,7 +144,8 @@ options:
   -h, --help   show this help message and exit
   --json
   --log        append the score to CAREERWRIGHT_HOME/practice.jsonl
-  --type TYPE  question type for the log (e.g. conflict, tech-kafka)
+  --type TYPE  question id from cr.py interview (e.g. conflict, tech-kafka): logged, and failure
+               or tradeoff also checks for a look back
   --app APP    application id for the log
 ```
 

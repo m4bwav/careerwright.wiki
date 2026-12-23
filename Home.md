@@ -2,5 +2,5 @@ careerwright helps with the job hunt after you find a lead: keyword gaps between
 
 - [Getting started](Getting-Started): what to install, then the plugin, then a first check.
 - [Troubleshooting](Troubleshooting): errors and their fixes.
-- [Command list](Command-List): every command of `cr.py` 0.2.0 with its options, from the tool's own help.
+- [Command list](Command-List): every command of `cr.py` 0.3.0 with its options, from the tool's own help.
 - The [README](https://github.com/m4bwav/careerwright#readme) has the overview.
